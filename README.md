@@ -55,24 +55,19 @@ The following figures are taken directly from the original 2020 dissertation.
 
 ### Pearson Residuals
 
-![Pearson residuals](figures/figure10_pearson_residuals.png)
+![Pearson residuals](figure10_pearson_residuals.png)
 
 ### Symmetrical Correspondence Analysis Biplot
 
-![Symmetrical biplot](figures/figure11_symmetrical_biplot.png)
+![Symmetrical biplot](figure11_symmetrical_biplot.png)
 
 ### Reduced Correspondence Analysis Biplot
 
-![Reduced biplot](figures/figure14_reduced_biplot.png)
+![Reduced biplot](figure14_reduced_biplot.png)
 
 ### Asymmetrical Correspondence Analysis Biplot
 
-![Asymmetrical biplot](figures/figure16_asymmetrical_biplot.png)
-
-[View all eight original figures](figures/)
-
-
-
+![Asymmetrical biplot](figure16_asymmetrical_biplot.png)
 
 ## Software
 
