@@ -49,6 +49,31 @@ The analysis is exploratory and examines associations between categories of reco
 | `Tables.tex` | Original statistical tables |
 | `References.bib` | Academic references |
 
+## Selected Results and Visualisations
+
+The following figures are taken directly from the original 2020 dissertation.
+
+### Pearson Residuals
+
+![Pearson residuals](figures/figure10_pearson_residuals.png)
+
+### Symmetrical Correspondence Analysis Biplot
+
+![Symmetrical biplot](figures/figure11_symmetrical_biplot.png)
+
+### Reduced Correspondence Analysis Biplot
+
+![Reduced biplot](figures/figure14_reduced_biplot.png)
+
+### Asymmetrical Correspondence Analysis Biplot
+
+![Asymmetrical biplot](figures/figure16_asymmetrical_biplot.png)
+
+[View all eight original figures](figures/)
+
+
+
+
 ## Software
 
 R, with the following packages:
